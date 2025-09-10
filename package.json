@@ -1,0 +1,41 @@
+{
+  "name": "ai-cli-oss",
+  "version": "1.0.0",
+  "description": "A command-line chatbot powered by Groq API",
+  "main": "index.js",
+  "bin": {
+    "ai-chat": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cli", "chatbot", "ai", "groq", "oss", "terminal"],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourname/ai-chat-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourname/ai-chat-cli/issues"
+  },
+  "homepage": "https://github.com/yourname/ai-chat-cli#readme",
+  "preferGlobal": true,
+  "files": [
+    "bin/cli.js",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "groq-sdk": "^0.7.0",
+    "commander": "^11.0.0",
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2",
+    "conf": "^10.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
